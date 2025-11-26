@@ -1,0 +1,228 @@
+:root {
+    --azul-escuro:#45858C;
+    --azul-claro:#A0D9D9;
+    --bege:#D9C589;
+    --marron:#BF9765;
+    --vermelho:#D92B04;
+}
+
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    /* escolha de fonte */
+    color: #333;
+    /* cor da linha */
+    /* background-color: var(--azul-escuro); */
+    /* cor de fundo */
+    line-height: 1.6;
+    /* altura da linha */
+}
+
+header {
+    background-image: url(./img/um.jpg);
+    /* imagem de fundo */
+    background-size: cover;
+    /* tamanho da imagem - cover diz que vai ficar inteira */
+    background-position: center;
+    /* posição da imagem - centralizar */
+    color: #fce5d6;
+    /* cor da fonte */
+    text-align: center;
+    /* alinhamento de texto */
+    padding: 100px 20px;
+    /* espaçamento do conteudo */
+    height: 100vh;
+    /* altura em porcentagem pelo tamanho da tela */
+    display: flex;
+    /* organiza os filhos de determinado elemento */
+    flex-direction: column;
+    /* direção do flex -  nesse caso deixa em coluna */
+    justify-content: center;
+    /* alinhar elemento - no caso centralizar */
+    align-items: center;
+    /* alinhar horizontal */
+    position: relative;
+    /*  */
+}
+
+header h1 {
+    font-size: 4em;
+    margin-bottom: 5px;
+    /* margem pra baixo*/
+    text-shadow: 10px 0px 20px #000000;
+}
+
+header p {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+    /* font-style: italic; */
+    text-shadow: 5px 5px 20px #000000;
+}
+
+header::before {
+    /*antes do header - vendo como se fosse uma camada, então antes das informações colocada no header*/
+    content: ' ';
+    position: absolute;
+    /*pra conseguir configurar os espaços que vem a seguir*/
+    top: 0;
+    /* zero espaço*/
+    left: 0;
+    /* zero espaço*/
+    right: 0;
+    /* zero espaço*/
+    bottom: 0;
+    /* zero espaço*/
+    /* background-color:#00000088; */
+    background: radial-gradient(circle, #00000044 0%, #da234718 100%);
+    z-index: 1;
+    /* posição da camada */
+}
+
+header * {
+    z-index: 2;
+}
+
+nav a {
+    border-radius: 5px;
+    color: #fce5d6;
+    text-decoration: none;
+    /* remover o sublinhado do link */
+    font-weight: bold;
+    margin: 0 15px;
+    padding: 10px 15px;
+    border: 2px solid #fce5d6;
+    background-color: #ffffff25;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background-color: #fce5d675;
+    /* color: #c59372 */
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 2.5em;
+    margin-bottom: 60px;
+    color: #45858C;
+    border-bottom: 3px solid #45858C;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* sempre usar # pra chamar uma id*/
+
+#produtos {
+    background-color: #45858c7e;
+}
+
+#produtos article {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+figure {
+
+    flex-basis: 30px;
+    /* deixar um tamanho aproximado pra cada filho*/
+    min-width: 250px;
+    /* largura minima*/
+    text-align: center;
+    /* background-color: #ffffff75; */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px #0000006c;
+    overflow: hidden;
+    /* esconde o que sobra de imagem pra caber a imagem na moldura */
+    transition: transform 0.3s;
+    opacity: 1;
+}
+
+figure:hover {
+    transform: translateY(-7px);
+    /* movimentar pra cima/baixo Y pros lados X */
+
+}
+
+img:hover {
+    opacity: 0.7;
+}
+
+figcaption {
+    padding: 15px 10px;
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #45858C;
+}
+
+#historico {
+    background-color: #45858C;
+}
+
+#historico p {
+    font-size: 1.1em;
+    text-align: justify;
+    margin: 20px auto;
+    max-width: 800px;
+    color: #fce5d6;
+}
+
+#historico h2 {
+    border-bottom: 3px solid #fce5d6;
+    color: #fce5d6;
+    Margin-bottom: 4 0px;
+}
+
+footer {
+    background-color: #45858c7e;
+    color: #45858C;
+    padding: 15px 15px;
+    text-align: center;
+    font-size: 0.8em;
+
+}
+
+footer p,
+footer address,
+footer a {
+    margin-bottom: 5px;
+    display: block;
+}
+
+* {
+    margin: 0;
+}
+
+.icones {
+    display: flex;
+    width: 200px;
+    margin: auto;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.icones a {
+    font-size: 25px;
+    color: #45858C;
+
+}
+
+.icones a:hover {
+    color: #A0D9D9;
+    text-shadow: 1px 1px 5px #000000;
+}
