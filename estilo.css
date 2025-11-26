@@ -8,10 +8,11 @@
 
 
 
+
 body {
     font-family: Arial, Helvetica, sans-serif;
     /* escolha de fonte */
-    color: #333;
+    color: var(--azul-escuro);
     /* cor da linha */
     /* background-color: var(--azul-escuro); */
     /* cor de fundo */
@@ -26,7 +27,7 @@ header {
     /* tamanho da imagem - cover diz que vai ficar inteira */
     background-position: center;
     /* posição da imagem - centralizar */
-    color: #fce5d6;
+    color: #ffffff;
     /* cor da fonte */
     text-align: center;
     /* alinhamento de texto */
@@ -61,10 +62,7 @@ header p {
 }
 
 header::before {
-    /*antes do header - vendo como se fosse uma camada, então antes das informações colocada no header*/
-    content: ' ';
-    position: absolute;
-    /*pra conseguir configurar os espaços que vem a seguir*/
+   
     top: 0;
     /* zero espaço*/
     left: 0;
@@ -74,7 +72,7 @@ header::before {
     bottom: 0;
     /* zero espaço*/
     /* background-color:#00000088; */
-    background: radial-gradient(circle, #00000044 0%, #da234718 100%);
+    background: radial-gradient(circle, #00000044 0%, #00000099 100%);
     z-index: 1;
     /* posição da camada */
 }
@@ -85,20 +83,21 @@ header * {
 
 nav a {
     border-radius: 5px;
-    color: #fce5d6;
+    color: #ffffff;
     text-decoration: none;
     /* remover o sublinhado do link */
     font-weight: bold;
     margin: 0 15px;
     padding: 10px 15px;
-    border: 2px solid #fce5d6;
+    border: 2px solid #ffffff;
     background-color: #ffffff25;
     transition: background-color 0.3s, color 0.3s;
 }
 
 nav a:hover {
-    background-color: #fce5d675;
+    background-color: #ffffff8e;
     /* color: #c59372 */
+    color: #ffffff;
 }
 
 section {
@@ -109,8 +108,8 @@ section {
 section h2 {
     font-size: 2.5em;
     margin-bottom: 60px;
-    color: #45858C;
-    border-bottom: 3px solid #45858C;
+    color: var(--azul-escuro);
+    border-bottom: 3px solid var(--azul-escuro);
     display: inline-block;
     padding-bottom: 5px;
 }
@@ -118,7 +117,7 @@ section h2 {
 /* sempre usar # pra chamar uma id*/
 
 #produtos {
-    background-color: #45858c7e;
+    background-color: var(--azul-claro);
 }
 
 #produtos article {
@@ -151,6 +150,7 @@ figure {
     /* esconde o que sobra de imagem pra caber a imagem na moldura */
     transition: transform 0.3s;
     opacity: 1;
+    background-color: #ffffff21;
 }
 
 figure:hover {
@@ -167,11 +167,11 @@ figcaption {
     padding: 15px 10px;
     font-weight: bold;
     font-size: 1.2em;
-    color: #45858C;
+    color: var(--azul-escuro);
 }
 
 #historico {
-    background-color: #45858C;
+    background-color: var(--azul-escuro);
 }
 
 #historico p {
@@ -179,18 +179,18 @@ figcaption {
     text-align: justify;
     margin: 20px auto;
     max-width: 800px;
-    color: #fce5d6;
+    color: #ffffff;
 }
 
 #historico h2 {
-    border-bottom: 3px solid #fce5d6;
-    color: #fce5d6;
-    Margin-bottom: 4 0px;
+    border-bottom: 3px solid #ffffff;
+    color: #ffffff;
+    Margin-bottom: 40px;
 }
 
 footer {
-    background-color: #45858c7e;
-    color: #45858C;
+    background-color: var(--azul-claro);
+    color: var(--azul-escuro);
     padding: 15px 15px;
     text-align: center;
     font-size: 0.8em;
@@ -204,7 +204,7 @@ footer a {
     display: block;
 }
 
-* {
+{
     margin: 0;
 }
 
@@ -218,11 +218,13 @@ footer a {
 
 .icones a {
     font-size: 25px;
-    color: #45858C;
+    color: var(--azul-escuro);
 
 }
 
 .icones a:hover {
-    color: #A0D9D9;
-    text-shadow: 1px 1px 5px #000000;
+    color: #45858c8a;
+   
 }
+
+* {margin: 0;}
